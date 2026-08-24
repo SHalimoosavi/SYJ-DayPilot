@@ -16,3 +16,5 @@ local.properties
 # Android Studio / IntelliJ
 .idea/
 *.iml
+# Kotlin / Gradle local state
+.kotlin/
